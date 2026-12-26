@@ -29,6 +29,4 @@ The tests cover reference values and input checks. They are useful regression ch
 
 The output is seconds. This calculates only transfer time; it does not calculate injection Δv or model eccentric starting orbits, inclination changes, perturbations, or finite burns.
 
-## Development note
-
-AI assistance contributed to parts of the implementation, tests, and documentation. This is an experimental educational project; review the code and assumptions before relying on it. The repository license is in [LICENSE](LICENSE).
+## Development note This is an experimental educational project; review the code and assumptions before relying on it. The repository license is in [LICENSE](LICENSE).
