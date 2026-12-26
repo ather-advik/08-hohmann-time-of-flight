@@ -12,7 +12,7 @@ From the repository root in PowerShell:
 
 ```powershell
 $env:PYTHONPATH = "src"
-py -m hohmann_time_of_flight "{"r1_m":7000000,"r2_m":14000000}"
+py -m hohmann_time_of_flight '{"r1_m":7000000,"r2_m":14000000}'
 ```
 
 The example is a reference calculation, not a measurement. The public function can also be imported directly from the package shown in `src/`.
